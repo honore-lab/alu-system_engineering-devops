@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 - Ceci n'est pas une page</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(circle at 30% 20%, #1e293b, #0b1020 70%);
+    font-family: "Segoe UI", system-ui, sans-serif; color: #e2e8f0; text-align: center; overflow: hidden;
+  }
+  .wrap { padding: 24px; position: relative; z-index: 2; }
+  .code { font-size: clamp(90px, 22vw, 220px); font-weight: 800; letter-spacing: 8px; line-height: 1;
+    background: linear-gradient(90deg, #38bdf8, #a78bfa, #f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .code span { display: inline-block; animation: float 3s ease-in-out infinite; }
+  .code span:nth-child(2) { animation-delay: .4s; }
+  .code span:nth-child(3) { animation-delay: .8s; }
+  h1 { font-size: clamp(20px, 4vw, 34px); margin: 18px 0 8px; font-style: italic; }
+  p { color: #94a3b8; max-width: 460px; margin: 0 auto 28px; line-height: 1.6; }
+  a { display: inline-block; padding: 12px 28px; border-radius: 999px; background: linear-gradient(90deg, #38bdf8, #a78bfa);
+    color: #0b1020; font-weight: 700; text-decoration: none; transition: transform .2s, box-shadow .2s; }
+  a:hover { transform: translateY(-3px); box-shadow: 0 10px 30px rgba(167,139,250,.4); }
+  .star { position: absolute; width: 3px; height: 3px; background: #fff; border-radius: 50%; opacity: .6; animation: twinkle 3s infinite; }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+  @keyframes twinkle { 0%,100% { opacity: .15; } 50% { opacity: .9; } }
+</style>
+</head>
+<body>
+  <div class="star" style="top:12%;left:15%"></div>
+  <div class="star" style="top:25%;left:80%;animation-delay:1s"></div>
+  <div class="star" style="top:70%;left:10%;animation-delay:2s"></div>
+  <div class="star" style="top:80%;left:70%;animation-delay:.5s"></div>
+  <div class="star" style="top:45%;left:92%;animation-delay:1.5s"></div>
+  <div class="wrap">
+    <div class="code"><span>4</span><span>0</span><span>4</span></div>
+    <h1>Ceci n'est pas une page</h1>
+    <p>The page you are looking for drifted off into space. It may have moved, or it never existed.</p>
+    <a href="/">Back to Earth</a>
+  </div>
+</body>
+</html>
